@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000043-A710-InfiniteKFourFreeGraphWithoutCountableTriangleFreeEdgeCover",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "00b7aee0d1ff1ffffdb8cf8cd4b9d7d08e84e9054f6c1fe4fe5ac5c9d08079fa",
+      "source": {
+        "revision": "c5cf98b6f37231bf8f59e6e086e35bb3779654d1",
+        "path": "README.md",
+        "sha256": "ea5da3c9eddff85cc9332bccbef04bffd44650b65f7efdbc1b3e088dfcf95c42",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Problem 5, printed page 224 (PDF page 2), opening question",
+        "prior_credit": "Erdős and Hajnal posed the question. Erdős credits Jon Folkman, Jaroslav Nešetřil and Vojtěch Rödl for the results with any prescribed finite number of triangle-free graphs."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there an infinite graph $G$ which contains no $K_4$ and is not the union of countably many triangle-free graphs?",
+          "title": "An infinite graph without four-vertex cliques or a countable triangle-free edge cover (Erdős Problem 595)",
+          "value": "The formal statement specifies the countably many edge subgraphs and their union, so a proof or disproof decides the infinite edge-cover question directly."
+        },
+        "zh": {
+          "statement": "是否存在一个无限图 $G$，它不含 $K_4$，且无法表示为可数多个无三角形图的并？",
+          "title": "无四阶团且无法用可数多个无三角形子图覆盖边的无限图（Erdős 第 595 题）",
+          "value": "形式化命题明确给出可数个边子图及其并，因此证明或否证该命题即可直接回答无限图的边覆盖问题。"
+        }
+      }
+    }
+  }
 }
